@@ -13,3 +13,12 @@ def fast_mul(x, y):
 for x in range(0, 100):
     for y in range(0, 100):
         assert fast_mul(x, y) == x * y
+
+
+for x in range(0, 100):
+    for y in range(0, 100):
+        if fast_mul(x, y) != x * y:
+            print("Ошибка во время тестирования!")
+            print("Ожидаемый результат: ", x * y)
+            print("Текущий результат: ", fast_mul(x, y))
+            exit(1)

@@ -11,11 +11,10 @@ def fast_pow(x, y):
     return res
 
 
-# x   y
-# 2   5
-# 4   2
-# 16  1
-
 for x in range(0, 100):
     for y in range(0, 100):
-        assert fast_pow(x, y) == x**y
+        if fast_pow(x, y) != x * y:
+            print("Ошибка во время тестирования!")
+            print("Ожидаемый результат: ", x * y)
+            print("Текущий результат: ", fast_pow(x, y))
+            exit(1)
