@@ -15,3 +15,5 @@ y = 3
 code = f"def f(x):\n{fast_mul_gen(y)}"
 if code != "def f(x):\n    result = x\n    result = result + x\n    result = result + x\n    return result":
     print("Ошибка при тестировании")
+
+# Комментарий для третьего коммита
